@@ -1064,35 +1064,7 @@
             right: 95px;
         }
 
-        /* Scroll to Top Button */
-        .scroll-top {
-            position: fixed;
-            bottom: 110px;
-            right: 30px;
-            width: 50px;
-            height: 50px;
-            background: var(--primary-color);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            cursor: pointer;
-            opacity: 0;
-            pointer-events: none;
-            transition: all 0.3s ease;
-            z-index: 998;
-        }
 
-        .scroll-top.visible {
-            opacity: 1;
-            pointer-events: all;
-        }
-
-        .scroll-top:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 5px 20px rgba(255, 107, 53, 0.5);
-        }
 
         /* Animations */
         @keyframes fadeInUp {
@@ -1128,9 +1100,23 @@
         }
 
         @media (max-width: 768px) {
+            .top-bar {
+                padding: 8px 3%;
+                font-size: 0.8rem;
+            }
+
             .top-bar-content {
                 justify-content: center;
                 text-align: center;
+                gap: 0.5rem;
+            }
+
+            .top-bar-item {
+                font-size: 0.85rem;
+            }
+
+            nav {
+                padding: 0.8rem 3%;
             }
 
             .menu-toggle {
@@ -1141,12 +1127,12 @@
                 position: fixed;
                 top: 0;
                 right: -100%;
-                width: 300px;
+                width: 280px;
                 height: 100vh;
                 background: var(--secondary-color);
                 flex-direction: column;
-                padding: 6rem 2rem 2rem;
-                gap: 2rem;
+                padding: 5rem 2rem 2rem;
+                gap: 1.5rem;
                 transition: right 0.3s ease;
                 box-shadow: -5px 0 20px rgba(0,0,0,0.3);
             }
@@ -1155,21 +1141,176 @@
                 right: 0;
             }
 
+            .logo-img {
+                width: 45px;
+                height: 45px;
+                font-size: 1.3rem;
+            }
+
+            .logo-text h1 {
+                font-size: 1.2rem;
+            }
+
+            .logo-text p {
+                font-size: 0.7rem;
+            }
+
+            .slide-content {
+                padding: 0 1rem;
+            }
+
             .slide-content h1 {
-                font-size: 2.5rem;
+                font-size: 2rem;
+                margin-bottom: 1rem;
             }
 
             .slide-content p {
-                font-size: 1.2rem;
+                font-size: 1rem;
+                margin-bottom: 1.5rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .hero-btn {
+                padding: 1rem 2rem;
+                font-size: 1rem;
+                width: 100%;
+                max-width: 300px;
             }
 
             .stats-section {
                 margin-top: 0;
+                padding: 3rem 3%;
+            }
+
+            .stats-container {
+                grid-template-columns: 1fr 1fr;
+                gap: 1.5rem;
+            }
+
+            .stat-box {
+                padding: 1.5rem 1rem;
+            }
+
+            .stat-box i {
+                font-size: 2rem;
+            }
+
+            .stat-number {
+                font-size: 2rem;
+            }
+
+            .stat-label {
+                font-size: 0.9rem;
+            }
+
+            section {
+                padding: 4rem 3%;
+            }
+
+            .section-header h3 {
+                font-size: 1rem;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+                margin-bottom: 0.8rem;
+            }
+
+            .section-header p {
+                font-size: 1rem;
+            }
+
+            .about-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .about-content h2 {
+                font-size: 2rem;
+            }
+
+            .about-content p {
+                font-size: 1rem;
+            }
+
+            .experience-badge {
+                bottom: 20px;
+                right: 20px;
+                padding: 1.5rem;
+            }
+
+            .experience-badge h3 {
+                font-size: 2rem;
+            }
+
+            .features-list {
+                grid-template-columns: 1fr;
             }
 
             .services-grid,
-            .gallery-grid {
+            .gallery-grid,
+            .artists-grid {
                 grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .service-image {
+                height: 200px;
+            }
+
+            .service-icon {
+                width: 60px;
+                height: 60px;
+                font-size: 1.5rem;
+                left: 20px;
+                bottom: -25px;
+            }
+
+            .service-content {
+                padding: 2.5rem 1.5rem 1.5rem;
+            }
+
+            .service-content h3 {
+                font-size: 1.3rem;
+            }
+
+            .gallery-item {
+                height: 280px;
+            }
+
+            .gallery-overlay {
+                padding: 1.5rem;
+            }
+
+            .gallery-overlay h4 {
+                font-size: 1.3rem;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .contact-info,
+            .contact-form {
+                padding: 2rem 1.5rem;
+            }
+
+            .contact-info h3 {
+                font-size: 1.5rem;
+            }
+
+            .contact-item {
+                gap: 1rem;
+                padding: 0.8rem;
+            }
+
+            .contact-item i {
+                font-size: 1.5rem;
             }
 
             .form-row {
@@ -1178,6 +1319,7 @@
 
             .footer-content {
                 grid-template-columns: 1fr;
+                gap: 2rem;
             }
 
             .whatsapp-float {
@@ -1191,32 +1333,347 @@
                 font-size: 2rem;
             }
 
-            .scroll-top {
-                bottom: 90px;
-                right: 20px;
+            .whatsapp-tooltip {
+                display: none;
             }
         }
 
         @media (max-width: 480px) {
-            .slide-content h1 {
-                font-size: 2rem;
+            .top-bar {
+                padding: 6px 2%;
+                font-size: 0.75rem;
             }
 
-            .slide-content p {
-                font-size: 1rem;
+            .top-bar-item {
+                font-size: 0.75rem;
             }
 
-            .hero-btn {
-                padding: 1rem 1.5rem;
-                font-size: 1rem;
+            nav {
+                padding: 0.6rem 2%;
             }
 
-            .section-header h2 {
-                font-size: 2rem;
+            .logo-img {
+                width: 40px;
+                height: 40px;
+                font-size: 1.1rem;
             }
 
             .logo-text h1 {
+                font-size: 1rem;
+            }
+
+            .logo-text p {
+                font-size: 0.65rem;
+            }
+
+            .slide-content h1 {
+                font-size: 1.6rem;
+                margin-bottom: 0.8rem;
+            }
+
+            .slide-content p {
+                font-size: 0.9rem;
+                margin-bottom: 1rem;
+            }
+
+            .hero-btn {
+                padding: 0.9rem 1.5rem;
+                font-size: 0.95rem;
+            }
+
+            .slider-controls {
+                bottom: 30px;
+            }
+
+            .slider-dot {
+                width: 12px;
+                height: 12px;
+            }
+
+            .slider-dot.active {
+                width: 30px;
+            }
+
+            .stats-section {
+                padding: 2rem 2%;
+            }
+
+            .stats-container {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+
+            .stat-box {
+                padding: 1.5rem;
+            }
+
+            .stat-box i {
+                font-size: 2rem;
+                margin-bottom: 0.8rem;
+            }
+
+            .stat-number {
+                font-size: 2rem;
+                margin-bottom: 0.3rem;
+            }
+
+            .stat-label {
+                font-size: 0.9rem;
+            }
+
+            section {
+                padding: 3rem 2%;
+            }
+
+            .section-header {
+                margin-bottom: 2rem;
+            }
+
+            .section-header h3 {
+                font-size: 0.95rem;
+                margin-bottom: 0.3rem;
+            }
+
+            .section-header h2 {
+                font-size: 1.6rem;
+                margin-bottom: 0.8rem;
+            }
+
+            .section-header p {
+                font-size: 0.95rem;
+            }
+
+            .about-content h3 {
+                font-size: 1rem;
+            }
+
+            .about-content h2 {
+                font-size: 1.6rem;
+                margin-bottom: 1rem;
+            }
+
+            .about-content p {
+                font-size: 0.95rem;
+                margin-bottom: 1rem;
+            }
+
+            .experience-badge {
+                padding: 1.2rem;
+                bottom: 15px;
+                right: 15px;
+            }
+
+            .experience-badge h3 {
+                font-size: 1.8rem;
+                margin-bottom: 0.3rem;
+            }
+
+            .experience-badge p {
+                font-size: 0.8rem;
+            }
+
+            .feature-item {
+                font-size: 0.9rem;
+            }
+
+            .feature-item i {
+                font-size: 1.1rem;
+            }
+
+            .service-card {
+                border-radius: 15px;
+            }
+
+            .service-image {
+                height: 180px;
+            }
+
+            .service-icon {
+                width: 55px;
+                height: 55px;
+                font-size: 1.3rem;
+                left: 15px;
+            }
+
+            .service-content {
+                padding: 2.3rem 1.2rem 1.2rem;
+            }
+
+            .service-content h3 {
                 font-size: 1.2rem;
+                margin-bottom: 0.8rem;
+            }
+
+            .service-content p {
+                font-size: 0.9rem;
+                margin-bottom: 1rem;
+            }
+
+            .gallery-item {
+                height: 250px;
+                border-radius: 15px;
+            }
+
+            .gallery-overlay {
+                padding: 1.2rem;
+            }
+
+            .gallery-overlay h4 {
+                font-size: 1.2rem;
+                margin-bottom: 0.3rem;
+            }
+
+            .gallery-overlay p {
+                font-size: 0.85rem;
+            }
+
+            .gallery-zoom {
+                width: 45px;
+                height: 45px;
+                font-size: 1.1rem;
+                top: 15px;
+                right: 15px;
+            }
+
+            .testimonials-section {
+                padding: 3rem 2%;
+            }
+
+            .testimonial-slide {
+                padding: 2rem 1.5rem;
+            }
+
+            .testimonial-text {
+                font-size: 1rem;
+                margin-bottom: 1.5rem;
+            }
+
+            .stars {
+                font-size: 1rem;
+                margin-bottom: 0.8rem;
+            }
+
+            .author-image {
+                width: 60px;
+                height: 60px;
+            }
+
+            .author-info h4 {
+                font-size: 1.1rem;
+            }
+
+            .author-info p {
+                font-size: 0.85rem;
+            }
+
+            .contact-info,
+            .contact-form {
+                padding: 1.5rem 1rem;
+                border-radius: 15px;
+            }
+
+            .contact-info h3 {
+                font-size: 1.4rem;
+                margin-bottom: 1.5rem;
+            }
+
+            .contact-item {
+                margin-bottom: 1.5rem;
+                padding: 0.8rem;
+            }
+
+            .contact-item i {
+                font-size: 1.3rem;
+                min-width: 35px;
+            }
+
+            .contact-item-content h4 {
+                font-size: 1rem;
+                margin-bottom: 0.3rem;
+            }
+
+            .contact-item-content p {
+                font-size: 0.85rem;
+            }
+
+            .social-icons {
+                gap: 0.8rem;
+                margin-top: 1.5rem;
+            }
+
+            .social-icon {
+                width: 45px;
+                height: 45px;
+                font-size: 1.1rem;
+            }
+
+            .form-group {
+                margin-bottom: 1.2rem;
+            }
+
+            .form-group label {
+                font-size: 0.9rem;
+                margin-bottom: 0.4rem;
+            }
+
+            .form-group input,
+            .form-group textarea,
+            .form-group select {
+                padding: 0.9rem 1.2rem;
+                font-size: 0.95rem;
+            }
+
+            .submit-btn {
+                padding: 1rem;
+                font-size: 1rem;
+            }
+
+            footer {
+                padding: 3rem 2% 1.5rem;
+            }
+
+            .footer-content {
+                gap: 2rem;
+                margin-bottom: 2rem;
+            }
+
+            .footer-about h3 {
+                font-size: 1.5rem;
+                margin-bottom: 0.8rem;
+            }
+
+            .footer-about p {
+                font-size: 0.9rem;
+                margin-bottom: 1.2rem;
+            }
+
+            .footer-section h4 {
+                font-size: 1.1rem;
+                margin-bottom: 1rem;
+            }
+
+            .footer-links li {
+                margin-bottom: 0.6rem;
+            }
+
+            .footer-links a {
+                font-size: 0.9rem;
+            }
+
+            .footer-bottom {
+                padding-top: 1.5rem;
+                font-size: 0.85rem;
+            }
+
+            .whatsapp-float {
+                bottom: 15px;
+                right: 15px;
+            }
+
+            .whatsapp-button {
+                width: 55px;
+                height: 55px;
+                font-size: 1.8rem;
             }
         }
     </style>
@@ -1724,12 +2181,7 @@
         </a>
     </div>
 
-    <!-- Scroll to Top Button -->
-    <div class="scroll-top" id="scrollTop">
-        <i class="fas fa-arrow-up"></i>
-    </div>
-
-    <!-- AOS Animation Library -->
+<!-- AOS Animation Library -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
 
     <script>
@@ -1852,24 +2304,6 @@
             
             // Reset form
             e.target.reset();
-        });
-
-        // Scroll to Top Button
-        const scrollTop = document.getElementById('scrollTop');
-
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 500) {
-                scrollTop.classList.add('visible');
-            } else {
-                scrollTop.classList.remove('visible');
-            }
-        });
-
-        scrollTop.addEventListener('click', () => {
-            window.scrollTo({
-                top: 0,
-                behavior: 'smooth'
-            });
         });
 
         // Smooth Scroll for all links
